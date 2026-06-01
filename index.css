@@ -12,10 +12,10 @@
 }
 
 :root {
-  --background-image: linear-gradient(#d0b200, #a58d00);
+  --background-image: linear-gradient(hsl(261, 68%, 63%), #180d72);
   --snd-bg-color: #656992;
-  --text-color: #000000;
-  --main-color:#d0b200;
+  --text-color: #000000de;
+  --main-color:#e3ea66;
   --main-color2: #59b2f4;
   --main-color1:#ffffff;
 }
